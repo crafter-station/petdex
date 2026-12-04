@@ -52,7 +52,7 @@ struct PetdexOnboardingView: View {
     @State private var testBubbleSent = false
 
     private static let desktopAppIcon: NSImage = {
-        if let url = Bundle.module.url(forResource: "petdex-desktop-icon", withExtension: "png"),
+        if let url = PetdexResources.url(forResource: "petdex-desktop-icon", withExtension: "png"),
            let image = NSImage(contentsOf: url)
         {
             return image
