@@ -8,6 +8,8 @@ import {
 } from "next/font/google";
 import { notFound } from "next/navigation";
 
+import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import { NextIntlClientProvider } from "next-intl";
 import {
   getMessages,
@@ -152,6 +154,8 @@ export default async function LocaleLayout({ children, params }: Props) {
             </ConditionalAuthProviders>
           </AppProviders>
         </NextIntlClientProvider>
+        <Analytics />
+        <SpeedInsights sampleRate={0.1} softNavs={false} />
       </body>
     </html>
   );
