@@ -144,7 +144,7 @@ jobs:
 
       - name: Upload Windows smoke screenshot
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: petdex-windows-smoke
           path: windows-smoke.png
@@ -214,14 +214,14 @@ jobs:
           Compress-Archive -Path crates/petdex-windows/target/release/petdex-windows.exe -DestinationPath petdex-windows-x86_64.zip -Force
 
       - name: Upload Windows release archive artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: petdex-windows-x86_64
           path: petdex-windows-x86_64.zip
           if-no-files-found: error
 
       - name: Upload Windows NSIS installer artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: Petdex-Setup
           path: Petdex-Setup.exe
