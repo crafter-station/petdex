@@ -48,8 +48,7 @@ export type CollectionValidationErrorCode =
   | "cover_pet_slug";
 
 export type CollectionValidationResult<T> =
-  | { ok: true; value: T }
-  | { ok: false; error: CollectionValidationErrorCode };
+  { ok: true; value: T } | { ok: false; error: CollectionValidationErrorCode };
 
 export type ValidatedCreateCollectionInput = {
   title: string;

@@ -31,8 +31,7 @@ export async function verifyCliBearer(
   if (!res.ok) return null;
 
   const data = (await res.json().catch(() => null)) as
-    | (Partial<Record<string, unknown>> & { sub?: string })
-    | null;
+    (Partial<Record<string, unknown>> & { sub?: string }) | null;
   if (!data || typeof data.sub !== "string" || !data.sub.startsWith("user_")) {
     return null;
   }

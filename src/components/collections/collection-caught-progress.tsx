@@ -18,13 +18,13 @@ export function CollectionCaughtProgress(props: Props) {
   useEffect(() => {
     if (!authActive || AuthCollectionCaughtProgress) return;
     let cancelled = false;
-    void import(
-      "@/components/collections/collection-caught-progress-auth"
-    ).then((mod) => {
-      if (!cancelled) {
-        setAuthCollectionCaughtProgress(() => mod.CollectionCaughtProgress);
-      }
-    });
+    void import("@/components/collections/collection-caught-progress-auth").then(
+      (mod) => {
+        if (!cancelled) {
+          setAuthCollectionCaughtProgress(() => mod.CollectionCaughtProgress);
+        }
+      },
+    );
     return () => {
       cancelled = true;
     };

@@ -75,8 +75,7 @@ export class AssetNotFoundError extends Error {
 
 export function createInMemoryAssetFetcher(
   assets:
-    | ReadonlyMap<string, Uint8Array>
-    | Readonly<Record<string, Uint8Array>>,
+    ReadonlyMap<string, Uint8Array> | Readonly<Record<string, Uint8Array>>,
 ): AssetFetcherPort {
   const store =
     assets instanceof Map ? new Map(assets) : new Map(Object.entries(assets));

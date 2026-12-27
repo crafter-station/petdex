@@ -1,6 +1,5 @@
 type HeaderBag =
-  | Pick<Headers, "get">
-  | Record<string, string | null | undefined>;
+  Pick<Headers, "get"> | Record<string, string | null | undefined>;
 
 const BLOCKED_IPS = new Set(["133.106.50.116"]);
 const BLOCKED_USER_AGENTS = ["petoverlaycompose-pixelartclassifier"];

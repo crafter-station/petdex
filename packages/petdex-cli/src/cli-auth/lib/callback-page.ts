@@ -36,8 +36,7 @@ export type CallbackFailureReason =
   | "closed";
 
 export type CallbackOutcome =
-  | { kind: "success" }
-  | { kind: "error"; reason: CallbackFailureReason };
+  { kind: "success" } | { kind: "error"; reason: CallbackFailureReason };
 
 /**
  * Where the success page's button points.

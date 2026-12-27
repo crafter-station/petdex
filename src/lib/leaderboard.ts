@@ -12,11 +12,7 @@ import { getAdminUserIds } from "@/lib/admin";
 import { db } from "@/lib/db/client";
 
 export type LeaderboardMetric =
-  | "pets"
-  | "likes"
-  | "installs"
-  | "rising"
-  | "collectors";
+  "pets" | "likes" | "installs" | "rising" | "collectors";
 
 export type LeaderboardRow = {
   ownerId: string;

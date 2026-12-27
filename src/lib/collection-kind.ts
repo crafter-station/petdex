@@ -6,10 +6,7 @@
 // Anything else is "other" (legacy hand-curated collections).
 
 export type CollectionKind =
-  | "franchise"
-  | "category"
-  | "category-sub"
-  | "other";
+  "franchise" | "category" | "category-sub" | "other";
 
 export function collectionKind(slug: string): CollectionKind {
   if (slug.startsWith("franchise-")) return "franchise";

@@ -314,24 +314,23 @@ describe("assertGameEligiblePetPack", () => {
     });
   });
 
-  it.each([
-    "unspecified",
-    "cc-by-nc",
-    "all-rights-reserved",
-  ] as const)("blocks %s with PetPackLicenseError", (blockedLicense) => {
-    const pack = parsePetPackV3(makeValidPack({ license: blockedLicense }));
+  it.each(["unspecified", "cc-by-nc", "all-rights-reserved"] as const)(
+    "blocks %s with PetPackLicenseError",
+    (blockedLicense) => {
+      const pack = parsePetPackV3(makeValidPack({ license: blockedLicense }));
 
-    let caught: unknown;
-    try {
-      assertGameEligiblePetPack(pack);
-    } catch (error) {
-      caught = error;
-    }
+      let caught: unknown;
+      try {
+        assertGameEligiblePetPack(pack);
+      } catch (error) {
+        caught = error;
+      }
 
-    expect(caught).toBeInstanceOf(PetPackLicenseError);
-    const err = caught as PetPackLicenseError;
-    expect(err.code).toBe("INELIGIBLE_PET_LICENSE");
-    expect(err.slug).toBe("boba-cat");
-    expect(err.license).toBe(blockedLicense);
-  });
+      expect(caught).toBeInstanceOf(PetPackLicenseError);
+      const err = caught as PetPackLicenseError;
+      expect(err.code).toBe("INELIGIBLE_PET_LICENSE");
+      expect(err.slug).toBe("boba-cat");
+      expect(err.license).toBe(blockedLicense);
+    },
+  );
 });

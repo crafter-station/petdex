@@ -5,12 +5,7 @@ import { cn } from "@/lib/utils";
 import { Badge } from "@/components/ui/badge";
 
 type BadgeVariant =
-  | "hot"
-  | "new"
-  | "limited"
-  | "verified"
-  | "top-creator"
-  | "featured";
+  "hot" | "new" | "limited" | "verified" | "top-creator" | "featured";
 type BadgePosition = "top-left" | "top-right" | "bottom-left" | "bottom-right";
 
 interface PetBadgeProps {
