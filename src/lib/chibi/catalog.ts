@@ -1,4 +1,5 @@
 export const MUELLE_REPO_URL = "https://github.com/crafter-station/Muelle";
+export const MUELLE_SITE_URL = "https://muelle.crafter.run";
 export const MUELLE_AUTHOR = "CristianOlivera1";
 export const MUELLE_LICENSE = "MIT";
 

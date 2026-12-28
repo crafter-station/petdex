@@ -8,6 +8,7 @@ import {
   MUELLE_AUTHOR,
   MUELLE_LICENSE,
   MUELLE_REPO_URL,
+  MUELLE_SITE_URL,
 } from "@/lib/chibi/catalog";
 import { buildLocaleAlternates, withLocale } from "@/lib/locale-routing";
 
@@ -68,6 +69,8 @@ export default async function ChibiPage({
     pairingNote: mascot.chibiOf
       ? t("pairingNote", { name: mascot.displayName, slug: mascot.chibiOf })
       : null,
+    fromMuelleLabel: t("fromMuelle"),
+    fromMuelleHref: MUELLE_SITE_URL,
   }));
 
   return (
@@ -85,6 +88,38 @@ export default async function ChibiPage({
             <p className="mt-5 max-w-2xl text-lg leading-8 text-muted-2">
               {t("body")}
             </p>
+            <p className="mt-5 max-w-2xl text-base leading-7 text-foreground">
+              {t.rich("backlink", {
+                project: (chunks) => (
+                  <Link
+                    href={MUELLE_SITE_URL}
+                    className="font-semibold text-brand underline-offset-2 hover:underline"
+                    rel="noreferrer"
+                    target="_blank"
+                  >
+                    {chunks}
+                  </Link>
+                ),
+              })}
+            </p>
+            <div className="mt-4 flex flex-wrap items-center gap-3">
+              <Link
+                href={MUELLE_SITE_URL}
+                className="btn-3d-brand inline-flex h-11 items-center rounded-full bg-brand-deep px-5 text-[13px] font-semibold text-white transition hover:bg-brand"
+                rel="noreferrer"
+                target="_blank"
+              >
+                {t("siteLink")}
+              </Link>
+              <Link
+                href={MUELLE_REPO_URL}
+                className="inline-flex h-11 items-center rounded-full border border-border-base bg-surface/70 px-5 text-[13px] font-semibold text-muted-1 backdrop-blur transition hover:border-brand/40 hover:text-foreground"
+                rel="noreferrer"
+                target="_blank"
+              >
+                {t("repoLink")}
+              </Link>
+            </div>
             <p className="mt-4 text-sm leading-6 text-muted-2">
               {t.rich("credit", {
                 author: MUELLE_AUTHOR,

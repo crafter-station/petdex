@@ -14,6 +14,8 @@ export type ChibiShowcasePet = {
   chibiOfLabel: string | null;
   chibiOfHref: string | null;
   pairingNote: string | null;
+  fromMuelleLabel: string;
+  fromMuelleHref: string;
 };
 
 type ChibiShowcaseProps = {
@@ -58,10 +60,18 @@ export function ChibiShowcase({ pets, selectAria }: ChibiShowcaseProps) {
                     {pet.displayName}
                   </span>
                 </button>
+                <Link
+                  href={pet.fromMuelleHref}
+                  className="mt-1 text-[11px] font-medium text-muted-2 underline-offset-2 hover:text-brand hover:underline"
+                  rel="noreferrer"
+                  target="_blank"
+                >
+                  {pet.fromMuelleLabel}
+                </Link>
                 {pet.chibiOfHref && pet.chibiOfLabel ? (
                   <Link
                     href={pet.chibiOfHref}
-                    className="mt-1 text-[11px] font-medium text-brand underline-offset-2 hover:underline"
+                    className="mt-0.5 text-[11px] font-medium text-brand underline-offset-2 hover:underline"
                   >
                     {pet.chibiOfLabel}
                   </Link>
@@ -79,6 +89,16 @@ export function ChibiShowcase({ pets, selectAria }: ChibiShowcaseProps) {
           </h2>
           <p className="mt-2 max-w-2xl text-sm leading-6 text-muted-2">
             {selected.description}
+          </p>
+          <p className="mt-2 text-sm">
+            <Link
+              href={selected.fromMuelleHref}
+              className="font-medium text-brand underline-offset-2 hover:underline"
+              rel="noreferrer"
+              target="_blank"
+            >
+              {selected.fromMuelleLabel}
+            </Link>
           </p>
           {selected.pairingNote && selected.chibiOfHref ? (
             <p className="mt-2 text-sm text-foreground">

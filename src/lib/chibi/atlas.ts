@@ -3,6 +3,7 @@ import {
   MUELLE_AUTHOR,
   MUELLE_LICENSE,
   MUELLE_REPO_URL,
+  MUELLE_SITE_URL,
 } from "@/lib/chibi/catalog";
 import {
   type MuelleFace,
@@ -207,10 +208,12 @@ export function chibiPetJson(mascot: ChibiMascot) {
       url: MUELLE_REPO_URL,
     },
     source: {
+      label: "Source: Muelle",
       project: "Muelle",
       author: MUELLE_AUTHOR,
       license: MUELLE_LICENSE,
       url: MUELLE_REPO_URL,
+      homepage: MUELLE_SITE_URL,
     },
     atlas: {
       width,

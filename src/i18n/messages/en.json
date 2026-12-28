@@ -1911,8 +1911,12 @@
     "eyebrow": "Chibi preview",
     "title": "Muelle mascots as Petdex pets",
     "body": "The Muelle dock mascots, packed into Petdex v1 atlases so they animate with the same renderer as every other pet. Art is used as-is, scaled with nearest-neighbour pixels.",
+    "backlink": "These chibi pets come from <project>Muelle</project>, a macOS-style dock for Windows.",
+    "siteLink": "Muelle site",
+    "repoLink": "GitHub",
     "credit": "Pixel art from <project>Muelle</project> by {author}, {license}.",
     "selectAria": "Select a chibi mascot",
+    "fromMuelle": "from Muelle",
     "chibiOf": "chibi of {slug}",
     "pairingNote": "{name} is the chibi version of an existing Petdex pet.",
     "atlasHint": "Each mascot uses a Petdex v1 atlas: 8 columns by 9 rows of 192×208 frames."

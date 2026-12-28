@@ -11,10 +11,12 @@
     "url": "https://github.com/crafter-station/Muelle"
   },
   "source": {
+    "label": "Source: Muelle",
     "project": "Muelle",
     "author": "CristianOlivera1",
     "license": "MIT",
-    "url": "https://github.com/crafter-station/Muelle"
+    "url": "https://github.com/crafter-station/Muelle",
+    "homepage": "https://muelle.crafter.run"
   },
   "atlas": {
     "width": 1536,

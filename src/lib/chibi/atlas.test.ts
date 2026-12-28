@@ -50,6 +50,18 @@ describe("chibi atlas generation", () => {
     expect(chibiPetJson(crab).chibiOf).toBe("claude-crab");
   });
 
+  it("credits Muelle as the source in every generated pet.json", () => {
+    for (const mascot of CHIBI_MASCOTS) {
+      const json = chibiPetJson(mascot);
+      expect(json.source).toMatchObject({
+        label: "Source: Muelle",
+        project: "Muelle",
+        url: "https://github.com/crafter-station/Muelle",
+        homepage: "https://muelle.crafter.run",
+      });
+    }
+  });
+
   it("commits v1 Petdex atlas dimensions for every mascot", async () => {
     const expected = canonicalSpriteDimensions(1);
     for (const mascot of CHIBI_MASCOTS) {
