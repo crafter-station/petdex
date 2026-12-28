@@ -4,6 +4,7 @@ const LOCALE_RE = /^\/(?:en|es|zh)(?=\/|$)/;
 const PUBLIC_HTML_PATHS = new Set([
   "/",
   "/about",
+  "/chibi",
   "/brand",
   "/built-with",
   "/collections",

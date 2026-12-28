@@ -1901,5 +1901,24 @@
       "windows": "Descargar para Windows",
       "linux": "Descargar para Linux"
     }
+  },
+  "chibi": {
+    "metadata": {
+      "title": "Mascotas chibi de Muelle",
+      "description": "Las mascotas pixel de Muelle renderizadas como pets de Petdex: idle, walk, wave y el resto del atlas de nueve estados.",
+      "ogTitle": "Mascotas chibi en Petdex"
+    },
+    "eyebrow": "Vista chibi",
+    "title": "Mascotas de Muelle como pets de Petdex",
+    "body": "Las mascotas del dock de Muelle, empaquetadas en atlas Petdex v1 para que animen con el mismo renderer que el resto. El arte se usa tal cual, escalado con nearest-neighbour.",
+    "backlink": "Estos pets chibi vienen de <project>Muelle</project>, un dock estilo macOS para Windows.",
+    "siteLink": "Sitio de Muelle",
+    "repoLink": "GitHub",
+    "credit": "Pixel art de <project>Muelle</project> por {author}, {license}.",
+    "selectAria": "Selecciona una mascota chibi",
+    "fromMuelle": "de Muelle",
+    "chibiOf": "chibi de {slug}",
+    "pairingNote": "{name} es la versión chibi de un pet existente en Petdex.",
+    "atlasHint": "Cada mascota usa un atlas Petdex v1: 8 columnas por 9 filas de fotogramas de 192×208."
   }
 }

@@ -138,6 +138,7 @@ const publicHtmlCacheHeaders = [
 
 const publicStaticHtmlPaths = [
   "/about",
+  "/chibi",
   "/brand",
   "/built-with",
   "/collections",

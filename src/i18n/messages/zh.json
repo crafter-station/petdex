@@ -2201,5 +2201,24 @@
       "linux": "下载 Linux 版"
     },
     "__fixme": true
+  },
+  "chibi": {
+    "metadata": {
+      "title": "来自 Muelle 的 Q 版吉祥物",
+      "description": "把 Muelle 的像素吉祥物渲染成 Petdex 宠物：待机、走路、挥手，以及九态图集中的其余动作。",
+      "ogTitle": "Petdex 上的 Q 版吉祥物"
+    },
+    "eyebrow": "Q 版预览",
+    "title": "把 Muelle 吉祥物做成 Petdex 宠物",
+    "body": "Muelle 程序坞里的吉祥物，打成 Petdex v1 图集，用和其它宠物相同的渲染器播放。画稿原样使用，只做最近邻整数缩放。",
+    "backlink": "这些 Q 版宠物来自 <project>Muelle</project>，一款面向 Windows 的 macOS 风格程序坞。",
+    "siteLink": "Muelle 网站",
+    "repoLink": "GitHub",
+    "credit": "像素画来自 <project>Muelle</project>，作者 {author}，{license}。",
+    "selectAria": "选择一只 Q 版吉祥物",
+    "fromMuelle": "来自 Muelle",
+    "chibiOf": "{slug} 的 Q 版",
+    "pairingNote": "{name} 是一只已有 Petdex 宠物的 Q 版。",
+    "atlasHint": "每只吉祥物都使用 Petdex v1 图集：8 列 × 9 行，每帧 192×208。"
   }
 }

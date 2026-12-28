@@ -16,6 +16,7 @@
     "hooks:install": "sh scripts/install-git-hooks.sh",
     "hooks:test": "sh scripts/pre-commit-hook-self-test.sh",
     "generate-assets": "bun scripts/generate-assets.ts",
+    "generate-chibi": "bun scripts/generate-chibi-atlases.ts",
     "manifest:snapshot:check": "bun --env-file=.env.local --env-file=.env.production.local --conditions react-server scripts/publish-manifest-snapshots.ts check",
     "manifest:snapshot:apply": "bun --env-file=.env.local --env-file=.env.production.local --conditions react-server scripts/publish-manifest-snapshots.ts apply",
     "thumbs:snapshot:check": "bun --env-file=.env.local --env-file=.env.production.local --conditions react-server scripts/publish-pet-thumbnails.ts check",
