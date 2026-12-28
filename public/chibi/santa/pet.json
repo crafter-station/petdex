@@ -1,0 +1,72 @@
+{
+  "id": "muelle-santa",
+  "slug": "santa",
+  "displayName": "Santa",
+  "description": "Papá Noel in a red coat, ivory beard, and gold buckle.",
+  "spriteVersionNumber": 1,
+  "license": "MIT",
+  "chibiOf": null,
+  "credit": {
+    "name": "CristianOlivera1",
+    "url": "https://github.com/crafter-station/Muelle"
+  },
+  "source": {
+    "project": "Muelle",
+    "author": "CristianOlivera1",
+    "license": "MIT",
+    "url": "https://github.com/crafter-station/Muelle"
+  },
+  "atlas": {
+    "width": 1536,
+    "height": 1872,
+    "frameWidth": 192,
+    "frameHeight": 208,
+    "states": {
+      "idle": {
+        "row": 0,
+        "frames": 6,
+        "frameDurationMs": 183
+      },
+      "running-right": {
+        "row": 1,
+        "frames": 8,
+        "frameDurationMs": 133
+      },
+      "running-left": {
+        "row": 2,
+        "frames": 8,
+        "frameDurationMs": 133
+      },
+      "waving": {
+        "row": 3,
+        "frames": 4,
+        "frameDurationMs": 175
+      },
+      "jumping": {
+        "row": 4,
+        "frames": 5,
+        "frameDurationMs": 168
+      },
+      "failed": {
+        "row": 5,
+        "frames": 8,
+        "frameDurationMs": 153
+      },
+      "waiting": {
+        "row": 6,
+        "frames": 6,
+        "frameDurationMs": 168
+      },
+      "running": {
+        "row": 7,
+        "frames": 6,
+        "frameDurationMs": 137
+      },
+      "review": {
+        "row": 8,
+        "frames": 6,
+        "frameDurationMs": 172
+      }
+    }
+  }
+}
