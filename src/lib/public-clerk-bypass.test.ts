@@ -8,6 +8,8 @@ describe("shouldBypassClerkMiddleware", () => {
       "/",
       "/es",
       "/built-with",
+      "/chibi",
+      "/es/chibi",
       "/zh/docs",
       "/download",
       "/leaderboard/",
