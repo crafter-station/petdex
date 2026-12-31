@@ -10,6 +10,10 @@ describe("slugify", () => {
   test("strips CJK to empty", () => {
     expect(slugify("绘梨衣")).toBe("");
   });
+
+  test("trims trailing hyphen created by 40-char truncation", () => {
+    expect(slugify(`${"a".repeat(39)} extra`)).toBe("a".repeat(39));
+  });
 });
 
 describe("deriveSlug", () => {
