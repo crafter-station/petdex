@@ -139,7 +139,8 @@
     "github": "GitHub",
     "discord": "Discord",
     "sponsor": "Patrocinar",
-    "sponsorAria": "Patrocinar en GitHub"
+    "sponsorAria": "Patrocinar en GitHub",
+    "crafterLaunches": "Lanzamientos"
   },
   "home": {
     "eyebrow": "El índice de mascotas para agentes de código",
@@ -1901,5 +1902,21 @@
       "windows": "Descargar para Windows",
       "linux": "Descargar para Linux"
     }
+  },
+  "crafterLaunches": {
+    "eyebrow": "De Crafter Station",
+    "title": "Lanzamientos semanales, un correo",
+    "body": "Un correo por semana con lo próximo que Crafter Station está lanzando: apps, herramientas y experimentos antes de que salgan.",
+    "subscribeAs": "Suscribirme como {email}",
+    "submitting": "Enviando",
+    "openPage": "Recibir lanzamientos",
+    "consent": "Al suscribirte, aceptas recibir un correo por semana de Crafter Station sobre próximos lanzamientos. Puedes darte de baja cuando quieras.",
+    "queued": "Revisa tu bandeja de entrada y confirma tu suscripción.",
+    "deferred": "Guardamos tu correo. El correo de confirmación llega en los próximos días.",
+    "requestReceived": "Revisa tu correo",
+    "requestSaved": "Solicitud guardada",
+    "rateLimited": "Demasiadas solicitudes ahora. Intenta de nuevo en un minuto o abre la página de lanzamientos.",
+    "unavailable": "No pudimos completar la solicitud. Abre la página de lanzamientos para suscribirte.",
+    "dismiss": "Descartar lanzamientos de Crafter Station"
   }
 }

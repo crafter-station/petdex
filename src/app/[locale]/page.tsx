@@ -17,6 +17,7 @@ import { toSurprisePet } from "@/lib/surprise-pets";
 import { cn } from "@/lib/utils";
 
 import { DesktopReleaseDialog } from "@/components/announce/desktop-release-dialog";
+import { CrafterLaunchesCta } from "@/components/brand/crafter-launches-cta";
 import { CollectionActionMenu } from "@/components/collections/collection-action-menu";
 import { CollectionCover } from "@/components/collections/collection-cover";
 import { DiscordLink } from "@/components/community/discord-link";
@@ -281,6 +282,10 @@ export default async function Home({
           <PetGallery initial={initialSearch} totalPets={totalPets} />
         ) : null}
       </section>
+
+      <div className="mx-auto w-full max-w-[1440px] px-5 md:px-8">
+        <CrafterLaunchesCta source="petdex-home" />
+      </div>
 
       <SiteFooter />
 

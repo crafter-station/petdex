@@ -1,12 +1,23 @@
 import Link from "next/link";
 
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+
+import {
+  type CrafterLaunchesLocale,
+  launchesPageUrl,
+} from "@/lib/crafter-launches";
 
 import { SponsorButton } from "@/components/brand/sponsor-button";
 import { DiscordLink } from "@/components/community/discord-link";
 
+import { hasLocale } from "@/i18n/config";
+
 export function SiteFooter() {
   const t = useTranslations("footer");
+  const requestLocale = useLocale();
+  const locale: CrafterLaunchesLocale = hasLocale(requestLocale)
+    ? requestLocale
+    : "en";
 
   return (
     <footer className="mx-auto w-full max-w-[1440px] px-5 py-10 md:px-8">
@@ -64,6 +75,14 @@ export function SiteFooter() {
             className="underline underline-offset-4 transition hover:text-[#2943CC] dark:hover:text-[#8CA3FF]"
           >
             {t("github")}
+          </a>
+          <a
+            href={launchesPageUrl(locale, "petdex-footer")}
+            target="_blank"
+            rel="noreferrer"
+            className="underline underline-offset-4 transition hover:text-brand"
+          >
+            {t("crafterLaunches")}
           </a>
           {process.env.NEXT_PUBLIC_DISCORD_INVITE_URL ? (
             <DiscordLink

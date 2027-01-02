@@ -5,6 +5,7 @@ import type { NextConfig } from "next";
 import createNextIntlPlugin from "next-intl/plugin";
 
 import { ensureBuildVersionFiles } from "./scripts/build-version";
+import { CRAFTER_LAUNCHES_ORIGIN } from "./src/lib/crafter-launches";
 
 const IS_MOCK = process.env.PETDEX_MOCK === "1";
 const IS_MOCK_AUTH = IS_MOCK || process.env.PETDEX_MOCK_AUTH === "1";
@@ -87,8 +88,9 @@ const cspDirectives = [
   // R2 reads via pub-*.r2.dev, R2 PUT uploads via the account-specific
   // S3 endpoint (*.r2.cloudflarestorage.com). Both must be on the
   // connect-src allowlist or browser fetch / XHR fail with a generic
-  // network error (root cause of issues #22-#80+).
-  `connect-src 'self' https://clerk.petdex.dev https://accounts.petdex.dev https://*.clerk.com https://*.clerk.accounts.dev https://api.clerk.com https://api.github.com https://challenges.cloudflare.com ${r2PublicSources} https://*.r2.cloudflarestorage.com https://va.vercel-scripts.com https://vitals.vercel-insights.com`,
+  // network error (root cause of issues #22-#80+). The exact launches
+  // origin is enough for the opt-in subscribe POST; no wildcard needed.
+  `connect-src 'self' https://clerk.petdex.dev https://accounts.petdex.dev https://*.clerk.com https://*.clerk.accounts.dev https://api.clerk.com https://api.github.com https://challenges.cloudflare.com ${r2PublicSources} https://*.r2.cloudflarestorage.com https://va.vercel-scripts.com https://vitals.vercel-insights.com ${CRAFTER_LAUNCHES_ORIGIN}`,
   "worker-src 'self' blob:",
   "manifest-src 'self'",
   "upgrade-insecure-requests",

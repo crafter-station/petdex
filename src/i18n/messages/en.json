@@ -139,7 +139,8 @@
     "github": "GitHub",
     "discord": "Discord",
     "sponsor": "Sponsor",
-    "sponsorAria": "Sponsor on GitHub"
+    "sponsorAria": "Sponsor on GitHub",
+    "crafterLaunches": "Launches"
   },
   "home": {
     "eyebrow": "The coding agent pet index",
@@ -1901,5 +1902,21 @@
       "windows": "Download for Windows",
       "linux": "Download for Linux"
     }
+  },
+  "crafterLaunches": {
+    "eyebrow": "From Crafter Station",
+    "title": "Weekly launches, one email",
+    "body": "One email a week with what Crafter Station is shipping next: apps, tools, and experiments before they land.",
+    "subscribeAs": "Subscribe as {email}",
+    "submitting": "Requesting",
+    "openPage": "Get weekly launches",
+    "consent": "By subscribing, you agree to receive one email a week from Crafter Station about upcoming launches. You can unsubscribe anytime.",
+    "queued": "Check your inbox and confirm your subscription.",
+    "deferred": "We saved your email. The confirmation email arrives in the next few days.",
+    "requestReceived": "Check your inbox",
+    "requestSaved": "Request saved",
+    "rateLimited": "Too many requests right now. Try again in a minute, or open the launches page.",
+    "unavailable": "Could not complete that request. Open the launches page to subscribe.",
+    "dismiss": "Dismiss Crafter Station launches"
   }
 }

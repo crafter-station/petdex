@@ -92,6 +92,7 @@
   --toy-cobalt: #3b59f2;
   --toy-navy: #101944;
   --toy-volt: #ffe259;
+  --toy-volt-edge: #c9a91f;
   --toy-sakura: #ff7aa2;
   --toy-mint: #34d399;
   --toy-ink: #101944;
@@ -815,4 +816,9 @@ input {
   font-size: 10px;
   letter-spacing: 0.12em;
   text-transform: uppercase;
+}
+.toy-tag-volt {
+  color: var(--toy-navy);
+  background: var(--toy-volt);
+  box-shadow: 0 2px 0 var(--toy-volt-edge);
 }

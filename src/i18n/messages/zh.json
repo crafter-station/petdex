@@ -146,7 +146,8 @@
     "github": "GitHub",
     "discord": "Discord",
     "sponsor": "赞助",
-    "sponsorAria": "在 GitHub 上赞助"
+    "sponsorAria": "在 GitHub 上赞助",
+    "crafterLaunches": "发布"
   },
   "home": {
     "eyebrow": "编程智能体宠物索引",
@@ -2201,5 +2202,21 @@
       "linux": "下载 Linux 版"
     },
     "__fixme": true
+  },
+  "crafterLaunches": {
+    "eyebrow": "来自 Crafter Station",
+    "title": "每周发布，一封邮件",
+    "body": "每周一封邮件，介绍 Crafter Station 即将发布的应用、工具与实验。",
+    "subscribeAs": "使用 {email} 订阅",
+    "submitting": "提交中",
+    "openPage": "订阅每周发布",
+    "consent": "订阅即表示你同意每周接收一封来自 Crafter Station 的英文邮件，内容为即将推出的发布。你可以随时退订。",
+    "queued": "请查看收件箱并确认订阅。",
+    "deferred": "我们已保存你的邮箱。确认邮件将在未来几天内送达。",
+    "requestReceived": "请查收邮件",
+    "requestSaved": "请求已保存",
+    "rateLimited": "请求过于频繁，请稍后再试，或打开发布页面。",
+    "unavailable": "无法完成该请求，请打开发布页面进行订阅。",
+    "dismiss": "不再显示 Crafter Station 发布提示"
   }
 }

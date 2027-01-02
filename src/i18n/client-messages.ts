@@ -7,6 +7,7 @@ export const CLIENT_MESSAGE_PATHS = [
   "collectionEditor",
   "commandLine",
   "common",
+  "crafterLaunches",
   "feedback",
   "footer",
   "gallery",
