@@ -21,9 +21,8 @@ import * as schema from "@/lib/db/schema";
 mock.module("server-only", () => ({}));
 mock.module("@/lib/db/client", () => ({ db: {}, schema }));
 
-const { deleteCollectionItemsQuery, insertCollectionItemsQuery } = await import(
-  "@/lib/collection-access"
-);
+const { deleteCollectionItemsQuery, insertCollectionItemsQuery } =
+  await import("@/lib/collection-access");
 
 const client = new PGlite();
 const db = drizzle(client);

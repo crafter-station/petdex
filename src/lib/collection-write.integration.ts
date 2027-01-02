@@ -91,12 +91,10 @@ CREATE TABLE user_profiles (
   user_id text PRIMARY KEY, display_name text, handle text, bio text, preferred_locale text DEFAULT 'en',
   featured_pet_slugs jsonb DEFAULT '[]', updated_at timestamptz DEFAULT now()
 );`);
-const { PATCH: legacyPatch } = await import(
-  "@/app/api/profile/collection/route"
-);
-const { PATCH: personalPatch } = await import(
-  "@/app/api/profile/collections/[id]/route"
-);
+const { PATCH: legacyPatch } =
+  await import("@/app/api/profile/collection/route");
+const { PATCH: personalPatch } =
+  await import("@/app/api/profile/collections/[id]/route");
 const { POST: create } = await import("@/app/api/profile/collections/route");
 const { db } = await import("./db/client");
 

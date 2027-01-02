@@ -18,8 +18,7 @@ const MAX_POLICY_SOURCE_PIXELS = 16_777_216;
 const MAX_POLICY_OUTPUT_CHARS = 2 * 1024 * 1024;
 
 export type PolicyReviewImageResult =
-  | { ok: true; dataUrl: string }
-  | { ok: false; reason: string };
+  { ok: true; dataUrl: string } | { ok: false; reason: string };
 
 export async function policyReviewImageDataUrl(
   spriteBuffer: Buffer,

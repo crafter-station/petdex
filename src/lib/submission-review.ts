@@ -204,9 +204,8 @@ export async function reviewSubmission(
       if (latestReview?.id !== reviewId) {
         checks.autopilot.reason = "review_superseded";
       } else {
-        const { applySubmissionAction } = await import(
-          "@/lib/submission-decisions"
-        );
+        const { applySubmissionAction } =
+          await import("@/lib/submission-decisions");
         const actionResult = await applySubmissionAction(
           row.id,
           decision.decision === "auto_approve"
@@ -956,8 +955,7 @@ function duplicateCheckDecision(args: {
 }
 
 type FetchBufferResult =
-  | { ok: true; buffer: Buffer }
-  | { ok: false; reason: string };
+  { ok: true; buffer: Buffer } | { ok: false; reason: string };
 
 async function fetchAllowedBuffer(
   url: string,

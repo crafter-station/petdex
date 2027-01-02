@@ -249,9 +249,8 @@ async function runPostApprovalEffects(
   if (!row.dominantColor) {
     void (async () => {
       try {
-        const { classifyColorFamily, extractDominantColor } = await import(
-          "@/lib/color-extract"
-        );
+        const { classifyColorFamily, extractDominantColor } =
+          await import("@/lib/color-extract");
         const dominantColor = await extractDominantColor(row.spritesheetUrl);
         if (!dominantColor) return;
         await db
@@ -275,9 +274,8 @@ async function runPostApprovalEffects(
   // manually from /admin/requests if the auto-pass missed something.
   void (async () => {
     try {
-      const { autoSuggestCandidates } = await import(
-        "@/lib/request-candidates"
-      );
+      const { autoSuggestCandidates } =
+        await import("@/lib/request-candidates");
       const result = await autoSuggestCandidates(row.id);
       if (result.inserted > 0) {
         console.log(
@@ -297,9 +295,8 @@ async function publishApprovedPublicArtifacts(
   actor: SubmissionActionActor,
 ): Promise<void> {
   try {
-    const { publishPetPublicArtifacts } = await import(
-      "@/lib/pet-public-artifacts"
-    );
+    const { publishPetPublicArtifacts } =
+      await import("@/lib/pet-public-artifacts");
     const artifacts = await publishPetPublicArtifacts({
       slug: row.slug,
       spritesheetUrl: row.spritesheetUrl,

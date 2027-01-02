@@ -1,8 +1,7 @@
 export type SpriteVersionNumber = 1 | 2;
 
 export type SpriteVersionParseResult =
-  | { ok: true; version: SpriteVersionNumber }
-  | { ok: false; value: unknown };
+  { ok: true; version: SpriteVersionNumber } | { ok: false; value: unknown };
 
 export function parseSpriteVersionNumber(
   petJson: Record<string, unknown> | null | undefined,

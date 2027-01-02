@@ -152,9 +152,7 @@ function applyAssetFields(
     currentValue: string,
     field: "spritesheetUrl" | "petJsonUrl" | "zipUrl",
     pendingField:
-      | "pendingSpritesheetUrl"
-      | "pendingPetJsonUrl"
-      | "pendingZipUrl",
+      "pendingSpritesheetUrl" | "pendingPetJsonUrl" | "pendingZipUrl",
   ): Response | null => {
     const target = value === currentValue ? null : value;
     if (target !== null && !isPendingAssetUrl(target, row.slug, role)) {

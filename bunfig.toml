@@ -1,0 +1,13 @@
+[fmt]
+ignorePatterns = [
+  "**/.agents/**",
+  "**/.claude/**",
+  "crates/**",
+  "packages/petdex-desktop-native/**",
+  "**/*.md",
+  "**/*.toml",
+  "**/*.yml",
+  "**/*.yaml",
+  "patches/**",
+  "**/src/assets/opencode-plugin.js",
+]

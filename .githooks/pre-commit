@@ -70,7 +70,7 @@ fi
 
 (
     cd "$staged_dir"
-    "$bun_bin" run check -- --vcs-enabled=false
+    "$bun_bin" run check
 )
 
 git diff --cached --name-only --diff-filter=ACMR -z -- '*.zig' >"$staged_paths"

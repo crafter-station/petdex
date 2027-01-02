@@ -38,11 +38,11 @@ export function isCurrentStickerExportAllowed(
 ): boolean {
   return Boolean(
     pet.status === "approved" &&
-      pet.spriteSha256 &&
-      approval?.scope === STICKER_EXPORT_SCOPE &&
-      approval.status === "allowed" &&
-      approval.sourceSha256 === pet.spriteSha256 &&
-      approval.policyVersion === STICKER_EXPORT_POLICY_VERSION,
+    pet.spriteSha256 &&
+    approval?.scope === STICKER_EXPORT_SCOPE &&
+    approval.status === "allowed" &&
+    approval.sourceSha256 === pet.spriteSha256 &&
+    approval.policyVersion === STICKER_EXPORT_POLICY_VERSION,
   );
 }
 
@@ -52,13 +52,13 @@ export function isCurrentStickerPublication(
 ): boolean {
   return Boolean(
     pet.spriteSha256 &&
-      publication?.status === "complete" &&
-      publication.sourceSha256 === pet.spriteSha256 &&
-      publication.artifactVersion === STICKER_ARTIFACT_VERSION &&
-      includesAll(publication.states, PET_STICKER_STATES) &&
-      includesAll(publication.formats, STICKER_PUBLIC_FORMATS) &&
-      includesAll(publication.profiles, STICKER_PUBLIC_PROFILES) &&
-      includesAll(publication.treatments, STICKER_PUBLIC_TREATMENTS),
+    publication?.status === "complete" &&
+    publication.sourceSha256 === pet.spriteSha256 &&
+    publication.artifactVersion === STICKER_ARTIFACT_VERSION &&
+    includesAll(publication.states, PET_STICKER_STATES) &&
+    includesAll(publication.formats, STICKER_PUBLIC_FORMATS) &&
+    includesAll(publication.profiles, STICKER_PUBLIC_PROFILES) &&
+    includesAll(publication.treatments, STICKER_PUBLIC_TREATMENTS),
   );
 }
 

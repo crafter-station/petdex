@@ -26,12 +26,7 @@ export type BrandAssetEntry = {
 
 export type BrandColorToken = {
   key:
-    | "cobalt"
-    | "deepNavy"
-    | "pearlShell"
-    | "voltYellow"
-    | "sakuraPink"
-    | "mint";
+    "cobalt" | "deepNavy" | "pearlShell" | "voltYellow" | "sakuraPink" | "mint";
   hex: string;
   oklch: string;
   cssVar: string;

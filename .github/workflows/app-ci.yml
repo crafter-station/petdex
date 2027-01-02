@@ -44,6 +44,8 @@ jobs:
 
       - name: Setup Bun
         uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.5.0
 
       - name: Reject whitespace errors in the change
         env:
@@ -67,7 +69,7 @@ jobs:
         run: bun install --frozen-lockfile
 
       - name: Typecheck
-        run: bunx tsc --noEmit
+        run: bun check --no-script
 
       - name: Run app tests
         run: bun test --timeout 60000

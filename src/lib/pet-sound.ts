@@ -200,8 +200,7 @@ export async function processPetSound(
 
   try {
     let bestCandidate:
-      | { normalizedPath: string; sizeBytes: number; lufs: number }
-      | undefined;
+      { normalizedPath: string; sizeBytes: number; lufs: number } | undefined;
 
     for (let attempt = 1; attempt <= MAX_RENDER_ATTEMPTS; attempt += 1) {
       const rawPath = path.join(tmpRoot, `${pet.slug}.${attempt}.raw.mp3`);

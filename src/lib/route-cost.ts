@@ -1,18 +1,8 @@
 export type RouteCostKind = "api" | "asset-api" | "metadata" | "page";
 export type RouteCostReferrerSource =
-  | "direct"
-  | "external"
-  | "internal"
-  | "search"
-  | "social"
-  | "unknown";
+  "direct" | "external" | "internal" | "search" | "social" | "unknown";
 export type RouteCostTrafficSource =
-  | "bot"
-  | "browser"
-  | "monitor"
-  | "prefetch"
-  | "preview"
-  | "unknown";
+  "bot" | "browser" | "monitor" | "prefetch" | "preview" | "unknown";
 
 export type RouteCostSample = {
   method: string;
@@ -25,8 +15,7 @@ export type RouteCostSample = {
 };
 
 type HeaderBag =
-  | Pick<Headers, "get">
-  | Record<string, string | null | undefined>;
+  Pick<Headers, "get"> | Record<string, string | null | undefined>;
 
 const LOCALE_SET = new Set(["en", "es", "zh"]);
 const DYNAMIC_ROUTE_PATTERNS = [

@@ -67,8 +67,7 @@ async function main() {
 
       const locale = inferLocale(
         (u.publicMetadata as Record<string, unknown>)?.preferredLocale as
-          | string
-          | undefined,
+          string | undefined,
       );
 
       if (dryRun) {

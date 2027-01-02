@@ -1,10 +1,7 @@
 export type SubmissionReviewStatus = "running" | "completed" | "failed";
 
 export type SubmissionReviewDecision =
-  | "auto_approve"
-  | "auto_reject"
-  | "hold"
-  | "no_decision";
+  "auto_approve" | "auto_reject" | "hold" | "no_decision";
 
 export type ReviewCheckDecision = "pass" | "hold" | "fail";
 

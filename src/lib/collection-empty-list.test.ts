@@ -23,9 +23,8 @@ const { petCollections } = schema;
 mock.module("server-only", () => ({}));
 mock.module("@/lib/db/client", () => ({ db: {}, schema }));
 
-const { collectionEmptyMemberListCondition } = await import(
-  "@/lib/collection-access"
-);
+const { collectionEmptyMemberListCondition } =
+  await import("@/lib/collection-access");
 
 // This suite builds its own PGlite client rather than importing @/lib/db/client.
 // Two reasons, and both have bitten this repo already:

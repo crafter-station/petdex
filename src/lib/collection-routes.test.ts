@@ -9,24 +9,28 @@ const suites = [
 ];
 
 for (const suite of suites) {
-  test(suite, async () => {
-    const child = Bun.spawn(
-      [process.execPath, "test", suite, "--timeout", "60000"],
-      {
-        cwd: process.cwd(),
-        env: process.env,
-        stdout: "pipe",
-        stderr: "pipe",
-      },
-    );
-    const [stdout, stderr, code] = await Promise.all([
-      new Response(child.stdout).text(),
-      new Response(child.stderr).text(),
-      child.exited,
-    ]);
-    expect({ code, output: code === 0 ? "" : stdout + stderr }).toEqual({
-      code: 0,
-      output: "",
-    });
-  }, 90000);
+  test(
+    suite,
+    async () => {
+      const child = Bun.spawn(
+        [process.execPath, "test", suite, "--timeout", "60000"],
+        {
+          cwd: process.cwd(),
+          env: process.env,
+          stdout: "pipe",
+          stderr: "pipe",
+        },
+      );
+      const [stdout, stderr, code] = await Promise.all([
+        new Response(child.stdout).text(),
+        new Response(child.stderr).text(),
+        child.exited,
+      ]);
+      expect({ code, output: code === 0 ? "" : stdout + stderr }).toEqual({
+        code: 0,
+        output: "",
+      });
+    },
+    90000,
+  );
 }

@@ -66,8 +66,14 @@ export const submittedPets = pgTable(
     zipUrl: text("zip_url").notNull(),
     spriteVersionNumber: integer("sprite_version_number").notNull().default(1),
     kind: petKind("kind").notNull().default("creature"),
-    vibes: jsonb("vibes").$type<string[]>().notNull().default(sql`'[]'::jsonb`),
-    tags: jsonb("tags").$type<string[]>().notNull().default(sql`'[]'::jsonb`),
+    vibes: jsonb("vibes")
+      .$type<string[]>()
+      .notNull()
+      .default(sql`'[]'::jsonb`),
+    tags: jsonb("tags")
+      .$type<string[]>()
+      .notNull()
+      .default(sql`'[]'::jsonb`),
     dominantColor: text("dominant_color"),
     colorFamily: text("color_family"),
     soundUrl: text("sound_url"),

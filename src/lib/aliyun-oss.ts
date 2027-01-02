@@ -38,8 +38,7 @@ export async function uploadWeChatQr(buffer: Buffer): Promise<QrUploadResult> {
     size: buffer.length,
     etag:
       ((archive.res.headers as Record<string, string>).etag as
-        | string
-        | undefined) ?? "",
+        string | undefined) ?? "",
   };
 }
 

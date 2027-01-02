@@ -50,7 +50,7 @@ PETDEX_HOOK_TEST_ZIG_LOG=$fixture/zig.log \
 PATH=$fixture/bin:$PATH \
     sh -c 'cd "$1" && "$2"' sh "$fixture" "$root/.githooks/pre-commit"
 
-grep -qx 'run check -- --vcs-enabled=false' "$fixture/bun.log"
+grep -qx 'run check' "$fixture/bun.log"
 test "$(grep -c '^3$' "$fixture/zig.log")" -eq 2
 test "$(grep -c 'fmt --check .*sample.*\.zig$' "$fixture/zig.log")" -eq 2
 git -C "$fixture" commit -qm 'fixture baseline'
