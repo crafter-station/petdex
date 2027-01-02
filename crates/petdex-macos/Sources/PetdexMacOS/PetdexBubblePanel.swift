@@ -27,13 +27,13 @@ private enum AgentLogoLoader {
         if let cached = cache[key] {
             return cached
         }
-        if let url = Bundle.module.url(forResource: key, withExtension: "png", subdirectory: "agents"),
+        if let url = PetdexResources.url(forResource: key, withExtension: "png", subdirectory: "agents"),
            let img = NSImage(contentsOf: url)
         {
             cache[key] = img
             return img
         }
-        if let fallbackUrl = Bundle.module.url(forResource: "fallback", withExtension: "png", subdirectory: "agents"),
+        if let fallbackUrl = PetdexResources.url(forResource: "fallback", withExtension: "png", subdirectory: "agents"),
            let img = NSImage(contentsOf: fallbackUrl)
         {
             cache[key] = img

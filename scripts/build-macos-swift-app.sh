@@ -85,9 +85,11 @@ if [[ -n "$SPARKLE_FRAMEWORK" ]]; then
 fi
 
 RESOURCE_BUNDLE="$BIN_DIR/PetdexMacOS_PetdexMacOS.bundle"
-if [[ -d "$RESOURCE_BUNDLE" ]]; then
-  cp -R "$RESOURCE_BUNDLE" "$APP_RESOURCES_DIR/"
+if [[ ! -d "$RESOURCE_BUNDLE" ]]; then
+  echo "build-macos-swift-app: resource bundle not found at $RESOURCE_BUNDLE" >&2
+  exit 1
 fi
+cp -R "$RESOURCE_BUNDLE" "$APP_RESOURCES_DIR/"
 
 sed \
   -e "s|__PETDEX_VERSION__|$PETDEX_VERSION|g" \
